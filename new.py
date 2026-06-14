@@ -4,6 +4,9 @@ class BankAccount:
         self.balance = balance
         self.transactions = []
 
+    def show_account_holder(self):
+        print(f"Account Holder: {self.account_holder}")
+
     def deposit(self, amount):
         if amount > 0:
             self.balance += amount
@@ -46,3 +49,4 @@ account.deposit(200)
 
 account.show_balance()
 account.show_transactions()
+account.show_account_holder()
